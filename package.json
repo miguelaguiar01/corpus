@@ -23,11 +23,11 @@
     "@playwright/test": "^1.63.0",
     "@types/node": "22.20.4",
     "cldr-core": "48.0.0",
-    "eslint": "^10.11.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.0.0",
     "prettier": "^3.9.9",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.70.1",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^5.0.2"
   },
   "license": "MIT"
